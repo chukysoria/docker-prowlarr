@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
 
-ARG BUILD_FROM=ghcr.io/chukysoria/baseimage-alpine:v3.0.0-3.25
+ARG BUILD_FROM=ghcr.io/chukysoria/baseimage-alpine:v3.0.0-3.25@sha256:2801e8de1f9d38b80747cd30e246910f16860eae50fcb618f39e3c6650fb6236
 FROM ${BUILD_FROM} 
 
 # set version label
