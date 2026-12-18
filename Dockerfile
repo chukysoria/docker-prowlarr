@@ -21,7 +21,7 @@ RUN \
   echo "**** install packages ****" && \
   apk add -U --upgrade --no-cache \
     icu-libs=78.3-r0 \
-    sqlite-libs=3.54.1-r0 \
+    sqlite-libs=3.54.1-r1 \
     xmlstarlet=1.7.0-r0 && \
   echo "**** install prowlarr ****" && \
   case ${BUILD_ARCH} in \
