@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
 
-ARG BUILD_FROM=ghcr.io/chukysoria/baseimage-alpine:v3.0.1-3.25@sha256:42f3d011dbfe974a35dc0be1868744a0284543fbfa3477d4fe976389354e62a5
+ARG BUILD_FROM=ghcr.io/chukysoria/baseimage-alpine:v3.0.2-3.25@sha256:c81e69f91f432f1bc872d48247260fe9fc286e8b8aed8be2d8f40c380788bbdc
 FROM ${BUILD_FROM} 
 
 # set version label
@@ -21,7 +21,7 @@ RUN \
   echo "**** install packages ****" && \
   apk add -U --upgrade --no-cache \
     icu-libs=78.3-r0 \
-    sqlite-libs=3.54.1-r0 \
+    sqlite-libs>=3.54.1-r0 \
     xmlstarlet=1.7.0-r0 && \
   echo "**** install prowlarr ****" && \
   case ${BUILD_ARCH} in \
